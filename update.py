@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Membuat dark_mode.svg dan light_mode.svg untuk README profil. Tanpa library tambahan."""
-import calendar, datetime, json, os, re, time, urllib.request
+import calendar, datetime, json, os, re, subprocess, tempfile, urllib.error, urllib.request
 from pathlib import Path
 from xml.sax.saxutils import escape
 
@@ -12,7 +12,7 @@ INFO = [
     ("Host", "HP 14s-fq1009AU"),
     ("CPU", "AMD Ryzen 3 5300U (4C/8T)"),
     ("Uptime", None),  # otomatis: umur akun GitHub
-    ("IDE", "VS Code"),
+    ("IDE", "VS Code, Cursor, Antigravity IDE"),
     None,
     ("Bahasa.Kode", "TypeScript, JavaScript, Python, PHP"),
     ("Bahasa.Web", "HTML, CSS, Markdown"),
@@ -21,7 +21,7 @@ INFO = [
     None,
     ("Hobi.Software", "Eksperimen AI, Termux, web app"),
 ]
-KONTAK = [("X", "@RyyyFordayyy"), ("Reddit", "u/NotExistensi"), ("LinkedIn", "hary-mukti-53a43437b")]
+KONTAK = [("Email", "harymukti757@gmail.com"), ("X", "@RyyyFordayyy"), ("Reddit", "u/NotExistensi"), ("LinkedIn", "hary-mukti-53a43437b")]
 # ========================
 
 ART = """                        **@%@*                                         
@@ -124,10 +124,10 @@ COL = """                        hhhhhh
 THEMES = {
     "dark_mode.svg": dict(bg="#0b1120", line="#1e293b", text="#cbd5e1", dim="#475569", key="#7fb89c",
         val="#93c5fd", add="#4ade80", rem="#f87171",
-        h="#7c8ba5", s="#e0b896", w="#e2e8f0", t="#5f86b0", o="#d99152", l="#8795a8"),
+        h="#7c8ba5", s="#ffd3c0", w="#e2e8f0", t="#5f86b0", o="#d99152", l="#8795a8"),
     "light_mode.svg": dict(bg="#f8fafc", line="#cbd5e1", text="#1e293b", dim="#94a3b8", key="#3f6b56",
         val="#1d4ed8", add="#15803d", rem="#b91c1c",
-        h="#0f172a", s="#a9714b", w="#64748b", t="#1e4e79", o="#b45309", l="#475569"),
+        h="#0f172a", s="#d98e7c", w="#64748b", t="#1e4e79", o="#b45309", l="#475569"),
 }
 WIDTH = 56  # lebar panel info (karakter)
 
@@ -140,6 +140,45 @@ def api(path):
     with urllib.request.urlopen(req, timeout=30) as r:
         body = r.read()
         return r.status, json.loads(body) if body else None
+
+
+# gambar, dependency, dan file hasil generate tidak dihitung sebagai baris kode
+ABAIKAN = re.compile(r"(^|/)(node_modules|vendor|dist|build)/|\.(svg|min\.js|min\.css)$|"
+                     r"(package-lock\.json|yarn\.lock|pnpm-lock\.yaml|composer\.lock|bun\.lockb?)$")
+
+
+def hitung_baris(nama, tmp):
+    """Baris yang ditambah dan dihapus USER di satu repo, dihitung langsung dari riwayat git."""
+    milik, page = set(), 1
+    while True:
+        try:
+            batch = api(f"/repos/{USER}/{nama}/commits?author={USER}&per_page=100&page={page}")[1]
+        except urllib.error.HTTPError as e:
+            if e.code == 409:  # repo masih kosong
+                return 0, 0
+            raise
+        milik.update(c["sha"] for c in batch)
+        if len(batch) < 100:
+            break
+        page += 1
+    if not milik:
+        return 0, 0
+    folder = os.path.join(tmp, nama)
+    subprocess.run(["git", "clone", "--quiet", "--bare", "--single-branch",
+                    f"https://github.com/{USER}/{nama}.git", folder], check=True, timeout=600)
+    log = subprocess.run(["git", "-C", folder, "log", "--numstat", "--format=@%H"], check=True,
+                         capture_output=True, encoding="utf-8", errors="replace").stdout
+    add = rem = 0
+    dihitung = False
+    for line in log.splitlines():
+        if line.startswith("@"):
+            dihitung = line[1:] in milik
+        elif dihitung and line:
+            a, d, path = line.split("\t", 2)
+            if a != "-" and not ABAIKAN.search(path):  # "-" = file biner
+                add += int(a)
+                rem += int(d)
+    return add, rem
 
 
 def ambil_statistik(s):
@@ -163,33 +202,21 @@ def ambil_statistik(s):
     except Exception as e:
         print("Gagal ambil commit:", e)
 
-    pending = [r["name"] for r in repos if not r["fork"]]
-    if not pending:
-        return s
-    add = rem = 0
-    for _ in range(8):  # GitHub butuh waktu menghitung (HTTP 202)
-        sisa = []
-        for name in pending:
+    sumber = [r["name"] for r in repos if not r["fork"]]
+    add = rem = gagal = 0
+    with tempfile.TemporaryDirectory() as tmp:
+        for name in sumber:
             try:
-                status, data = api(f"/repos/{USER}/{name}/stats/contributors")
+                a, d = hitung_baris(name, tmp)
+                add += a
+                rem += d
+                print(f"{name}: +{a} -{d}")
             except Exception as e:
-                print(name, e)
-                sisa.append(name)
-                continue
-            if status == 202:
-                sisa.append(name)
-                continue
-            for c in data or []:
-                if (c.get("author") or {}).get("login", "").lower() == USER.lower():
-                    add += sum(w["a"] for w in c["weeks"])
-                    rem += sum(w["d"] for w in c["weeks"])
-        pending = sisa
-        if not pending:
-            s.update(add=add, rem=rem)
-            break
-        time.sleep(8)
-    else:
-        print("Baris kode belum siap untuk:", pending)
+                gagal += 1
+                print("Gagal hitung baris:", name, e)
+    # kalau ada repo gagal, angka lama dipertahankan (kecuali belum pernah ada angka)
+    if gagal < len(sumber) and (not gagal or s.get("add") is None):
+        s.update(add=add, rem=rem)
     return s
 
 
