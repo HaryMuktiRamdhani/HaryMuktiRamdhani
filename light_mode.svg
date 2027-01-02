@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="990" height="520" viewBox="0 0 990 520" role="img" aria-label="Profil GitHub Hary Mukti Ramdhani">
-<!--stats:{"repo": 15, "follower": 5, "commit": 488, "bintang": 16, "add": 223525, "rem": 49922}-->
+<!--stats:{"repo": 16, "follower": 5, "commit": 490, "bintang": 16, "add": 223557, "rem": 49922}-->
 <style>text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;white-space:pre}</style>
 <rect x=".5" y=".5" width="989" height="519" rx="12" fill="#f8fafc" stroke="#cbd5e1"/>
 <text xml:space="preserve" x="162" y="28" font-size="10" fill="#0f172a" textLength="36" lengthAdjust="spacingAndGlyphs">**@%@*</text>
@@ -284,7 +284,7 @@
 <text xml:space="preserve" x="484" y="458" font-size="15" fill="#3f6b56" textLength="36" lengthAdjust="spacingAndGlyphs">Repo</text>
 <text xml:space="preserve" x="520" y="458" font-size="15" fill="#1e293b" textLength="18" lengthAdjust="spacingAndGlyphs">: </text>
 <text xml:space="preserve" x="538" y="458" font-size="15" fill="#94a3b8" textLength="162" lengthAdjust="spacingAndGlyphs">................. </text>
-<text xml:space="preserve" x="700" y="458" font-size="15" fill="#1d4ed8" textLength="18" lengthAdjust="spacingAndGlyphs">15</text>
+<text xml:space="preserve" x="700" y="458" font-size="15" fill="#1d4ed8" textLength="18" lengthAdjust="spacingAndGlyphs">16</text>
 <text xml:space="preserve" x="718" y="458" font-size="15" fill="#94a3b8" textLength="27" lengthAdjust="spacingAndGlyphs"> | </text>
 <text xml:space="preserve" x="745" y="458" font-size="15" fill="#3f6b56" textLength="63" lengthAdjust="spacingAndGlyphs">Bintang</text>
 <text xml:space="preserve" x="808" y="458" font-size="15" fill="#1e293b" textLength="18" lengthAdjust="spacingAndGlyphs">: </text>
@@ -294,7 +294,7 @@
 <text xml:space="preserve" x="484" y="478" font-size="15" fill="#3f6b56" textLength="54" lengthAdjust="spacingAndGlyphs">Commit</text>
 <text xml:space="preserve" x="538" y="478" font-size="15" fill="#1e293b" textLength="18" lengthAdjust="spacingAndGlyphs">: </text>
 <text xml:space="preserve" x="556" y="478" font-size="15" fill="#94a3b8" textLength="135" lengthAdjust="spacingAndGlyphs">.............. </text>
-<text xml:space="preserve" x="691" y="478" font-size="15" fill="#1d4ed8" textLength="27" lengthAdjust="spacingAndGlyphs">488</text>
+<text xml:space="preserve" x="691" y="478" font-size="15" fill="#1d4ed8" textLength="27" lengthAdjust="spacingAndGlyphs">490</text>
 <text xml:space="preserve" x="718" y="478" font-size="15" fill="#94a3b8" textLength="27" lengthAdjust="spacingAndGlyphs"> | </text>
 <text xml:space="preserve" x="745" y="478" font-size="15" fill="#3f6b56" textLength="72" lengthAdjust="spacingAndGlyphs">Follower</text>
 <text xml:space="preserve" x="817" y="478" font-size="15" fill="#1e293b" textLength="18" lengthAdjust="spacingAndGlyphs">: </text>
@@ -304,8 +304,8 @@
 <text xml:space="preserve" x="484" y="498" font-size="15" fill="#3f6b56" textLength="90" lengthAdjust="spacingAndGlyphs">Baris.Kode</text>
 <text xml:space="preserve" x="574" y="498" font-size="15" fill="#1e293b" textLength="18" lengthAdjust="spacingAndGlyphs">: </text>
 <text xml:space="preserve" x="592" y="498" font-size="15" fill="#94a3b8" textLength="99" lengthAdjust="spacingAndGlyphs">.......... </text>
-<text xml:space="preserve" x="691" y="498" font-size="15" fill="#1d4ed8" textLength="90" lengthAdjust="spacingAndGlyphs">173.603 ( </text>
-<text xml:space="preserve" x="781" y="498" font-size="15" fill="#15803d" textLength="81" lengthAdjust="spacingAndGlyphs">223.525++</text>
+<text xml:space="preserve" x="691" y="498" font-size="15" fill="#1d4ed8" textLength="90" lengthAdjust="spacingAndGlyphs">173.635 ( </text>
+<text xml:space="preserve" x="781" y="498" font-size="15" fill="#15803d" textLength="81" lengthAdjust="spacingAndGlyphs">223.557++</text>
 <text xml:space="preserve" x="862" y="498" font-size="15" fill="#1e293b" textLength="18" lengthAdjust="spacingAndGlyphs">, </text>
 <text xml:space="preserve" x="880" y="498" font-size="15" fill="#b91c1c" textLength="72" lengthAdjust="spacingAndGlyphs">49.922--</text>
 <text xml:space="preserve" x="952" y="498" font-size="15" fill="#1d4ed8" textLength="18" lengthAdjust="spacingAndGlyphs"> )</text>
