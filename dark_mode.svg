@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="990" height="520" viewBox="0 0 990 520" role="img" aria-label="Profil GitHub Hary Mukti Ramdhani">
-<!--stats:{"repo": 15, "follower": 5, "commit": 485}-->
+<!--stats:{"repo": 15, "follower": 5, "commit": 485, "bintang": 16}-->
 <style>text{font-family:ui-monospace,SFMono-Regular,Consolas,'Liberation Mono',Menlo,monospace;white-space:pre}</style>
 <rect x=".5" y=".5" width="989" height="519" rx="12" fill="#0b1120" stroke="#1e293b"/>
 <text xml:space="preserve" x="162" y="28" font-size="10" fill="#7c8ba5" textLength="36" lengthAdjust="spacingAndGlyphs">**@%@*</text>
@@ -283,8 +283,8 @@
 <text xml:space="preserve" x="718" y="438" font-size="15" fill="#475569" textLength="27" lengthAdjust="spacingAndGlyphs"> | </text>
 <text xml:space="preserve" x="745" y="438" font-size="15" fill="#7fb89c" textLength="63" lengthAdjust="spacingAndGlyphs">Bintang</text>
 <text xml:space="preserve" x="808" y="438" font-size="15" fill="#cbd5e1" textLength="18" lengthAdjust="spacingAndGlyphs">: </text>
-<text xml:space="preserve" x="826" y="438" font-size="15" fill="#475569" textLength="99" lengthAdjust="spacingAndGlyphs">.......... </text>
-<text xml:space="preserve" x="925" y="438" font-size="15" fill="#93c5fd" textLength="27" lengthAdjust="spacingAndGlyphs">...</text>
+<text xml:space="preserve" x="826" y="438" font-size="15" fill="#475569" textLength="108" lengthAdjust="spacingAndGlyphs">........... </text>
+<text xml:space="preserve" x="934" y="438" font-size="15" fill="#93c5fd" textLength="18" lengthAdjust="spacingAndGlyphs">16</text>
 <text xml:space="preserve" x="466" y="458" font-size="15" fill="#475569" textLength="18" lengthAdjust="spacingAndGlyphs">. </text>
 <text xml:space="preserve" x="484" y="458" font-size="15" fill="#7fb89c" textLength="54" lengthAdjust="spacingAndGlyphs">Commit</text>
 <text xml:space="preserve" x="538" y="458" font-size="15" fill="#cbd5e1" textLength="18" lengthAdjust="spacingAndGlyphs">: </text>
