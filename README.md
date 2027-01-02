@@ -7,13 +7,7 @@
   </picture>
 </a>
 
-<br><br>
-
-</div>
-
-## Contribution activity
-
-<div align="center">
+<br>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HaryMuktiRamdhani/HaryMuktiRamdhani/output/bomberman-contribution-graph-dark.svg" />
@@ -21,7 +15,7 @@
   <img alt="bomberman contribution graph" src="https://raw.githubusercontent.com/HaryMuktiRamdhani/HaryMuktiRamdhani/output/bomberman-contribution-graph.svg" />
 </picture>
 
-<br><br>
+<br>
 
 <a href="mailto:harymukti757@gmail.com"><img src="email.svg" alt="Email" width="40" height="40" /></a>&nbsp;&nbsp;
 <a href="https://x.com/RyyyFordayyy"><img src="x.svg" alt="X" width="40" height="40" /></a>&nbsp;&nbsp;
