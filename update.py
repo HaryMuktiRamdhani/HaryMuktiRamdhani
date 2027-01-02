@@ -143,7 +143,7 @@ def api(path):
 
 
 # gambar, dependency, dan file hasil generate tidak dihitung sebagai baris kode
-ABAIKAN = re.compile(r"(^|/)(node_modules|vendor|dist|build)/|\.(svg|min\.js|min\.css)$|"
+ABAIKAN = re.compile(r"(^|/)(node_modules|vendor|dist|build|venv|\.venv|site-packages|__pycache__|\.next)/|\.(svg|csv|min\.js|min\.css)$|"
                      r"(package-lock\.json|yarn\.lock|pnpm-lock\.yaml|composer\.lock|bun\.lockb?)$")
 
 

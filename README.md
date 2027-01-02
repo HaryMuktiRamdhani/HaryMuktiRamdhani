@@ -9,6 +9,7 @@
 
 <br><br>
 
+<a href="mailto:harymukti757@gmail.com"><img src="email.svg" alt="Email" width="40" height="40" /></a>&nbsp;&nbsp;
 <a href="https://x.com/RyyyFordayyy"><img src="x.svg" alt="X" width="40" height="40" /></a>&nbsp;&nbsp;
 <a href="https://www.reddit.com/user/NotExistensi/"><img src="reddit.svg" alt="Reddit" width="40" height="40" /></a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/hary-mukti-53a43437b/"><img src="linkedin.svg" alt="LinkedIn" width="40" height="40" /></a>
