@@ -9,6 +9,20 @@
 
 <br><br>
 
+</div>
+
+## Contribution activity
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/HaryMuktiRamdhani/HaryMuktiRamdhani/output/bomberman-contribution-graph-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/HaryMuktiRamdhani/HaryMuktiRamdhani/output/bomberman-contribution-graph.svg" />
+  <img alt="bomberman contribution graph" src="https://raw.githubusercontent.com/HaryMuktiRamdhani/HaryMuktiRamdhani/output/bomberman-contribution-graph.svg" />
+</picture>
+
+<br><br>
+
 <a href="mailto:harymukti757@gmail.com"><img src="email.svg" alt="Email" width="40" height="40" /></a>&nbsp;&nbsp;
 <a href="https://x.com/RyyyFordayyy"><img src="x.svg" alt="X" width="40" height="40" /></a>&nbsp;&nbsp;
 <a href="https://www.reddit.com/user/NotExistensi/"><img src="reddit.svg" alt="Reddit" width="40" height="40" /></a>&nbsp;&nbsp;
