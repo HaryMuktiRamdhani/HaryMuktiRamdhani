@@ -124,7 +124,7 @@ COL = """                        hhhhhh
 THEMES = {
     "dark_mode.svg": dict(bg="#0b1120", line="#1e293b", text="#cbd5e1", dim="#475569", key="#7fb89c",
         val="#93c5fd", add="#4ade80", rem="#f87171",
-        h="#7c8ba5", s="#ffd3c0", w="#e2e8f0", t="#5f86b0", o="#d99152", l="#8795a8"),
+        h="#7c8ba5", s="#ffebc8", w="#e2e8f0", t="#5f86b0", o="#d99152", l="#8795a8"),
     "light_mode.svg": dict(bg="#f8fafc", line="#cbd5e1", text="#1e293b", dim="#94a3b8", key="#3f6b56",
         val="#1d4ed8", add="#15803d", rem="#b91c1c",
         h="#0f172a", s="#d98e7c", w="#64748b", t="#1e4e79", o="#b45309", l="#475569"),
@@ -271,7 +271,10 @@ def render(s, c):
 
     def teks(x, y, t, cls, cw, size):
         out.append(f'<text xml:space="preserve" x="{x}" y="{y}" font-size="{size}" fill="{c[cls]}" '
-                   f'textLength="{len(t) * cw:g}" lengthAdjust="spacingAndGlyphs">{escape(t)}</text>')
+                   f'textLength="{len(t) * cw:g}" lengthAdjust="spacingAndGlyphs"'
+                   # kulit dipertebal sedikit (mode gelap) supaya warnanya kelihatan cerah
+                   + (f' stroke="{c[cls]}" stroke-width=".35"' if cls == "s" and c["bg"] == "#0b1120" else "")
+                   + f'>{escape(t)}</text>')
 
     for y, (row, col) in enumerate(zip(ART, COL)):
         for m in re.finditer(r"([hswtol])\1*", col):
